@@ -1,0 +1,40 @@
+{
+  "tag": "CRC",
+  "mode": "COUNT",
+  "covariates": [
+    "urban_population_share",
+    "physicians_per_1000",
+    "sex_ratio",
+    "fiscal_autonomy",
+    "pop80_share",
+    "general_recipient_rate",
+    "university_graduate_share",
+    "smoking_rate",
+    "obesity_rate",
+    "walking_rate",
+    "public_sport_fac_per100k",
+    "screening_uptake",
+    "clinics_per100k"
+  ],
+  "negative_controls": [
+    "hit_and_run_rate"
+  ],
+  "vifs": {
+    "urban_population_share": 4.35,
+    "physicians_per_1000": 2.52,
+    "sex_ratio": 2.26,
+    "fiscal_autonomy": 1.67,
+    "pop80_share": 6.62,
+    "general_recipient_rate": 2.94,
+    "university_graduate_share": 4.17,
+    "smoking_rate": 1.96,
+    "obesity_rate": 1.91,
+    "walking_rate": 1.47,
+    "public_sport_fac_per100k": 2.75,
+    "screening_uptake": 1.31,
+    "clinics_per100k": 3.05
+  },
+  "dropped_vif": [],
+  "n_excluded_boundary_cells": 6,
+  "ho": 0
+}
